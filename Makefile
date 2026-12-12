@@ -16,7 +16,7 @@ MERMAID_CLI_VERSION := 12.0.0
 # renovate: datasource=docker depName=plantuml/plantuml
 PLANTUML_VERSION    := 1.2026.8
 # renovate: datasource=npm depName=renovate
-RENOVATE_VERSION    := 44.104.0
+RENOVATE_VERSION    := 45.15.3
 # renovate: datasource=npm depName=depcheck
 DEPCHECK_VERSION    := 1.4.7
 # renovate: datasource=npm depName=@lhci/cli
